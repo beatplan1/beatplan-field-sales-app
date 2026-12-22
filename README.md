@@ -1,11 +1,16 @@
-# Beatplan.app: field sales app you buy once and own, with full source code
+# Beatplan.app: field sales app for distributors, ag retailers and co-ops (hosted, or buy the source once)
 
-**Ownable software, not SaaS.** Beatplan.app is a field sales and fleet management app for distributors and companies whose reps visit dealers, retailers and farmers. It is sold as a **one-time licence with the full source code** (Expo / React Native for iPhone and Android, a web console, and a Supabase Postgres database), so there are **no per-user fees** and adding reps costs nothing.
+Beatplan.app is a field sales and fleet management app for distributors, ag retailers, farm supply co-ops and companies whose reps visit dealers, retailers and growers. Two ways to get it, both with **no per-user fees**:
+
+- **Hosted:** your own workspace, **7 days free with no card**, then **US$1,490 a month for up to 25 people in the field**. Start at https://beatplan.app/start
+- **Own the source:** a **one-time licence with the full source code** (Expo / React Native for iPhone and Android, a web console, and a Supabase Postgres database), from US$2,900.
+
+It also works inside Claude: the [Beatplan connector](https://claude.ai/directory/beatplan) plans a week of visits from a pasted customer list and puts it on each rep's phone with a GPS check-in, free for 7 days.
 
 It has run the field team of a real fertilizer distributor every working day since November 2025.
 
 - Website and pricing: https://beatplan.app
-- Live demo, no sign-up: https://beatplan-demo.netlify.app
+- Live demo, no sign-up: https://demo.beatplan.app
 - What it does and doesn't do: https://beatplan.app/facts
 
 > **This repository contains no source code.** It describes the product. The source code is delivered on purchase from [beatplan.app](https://beatplan.app).
@@ -31,17 +36,20 @@ It has run the field team of a real fertilizer distributor every working day sin
 | Events | Farmer meetings and field days with attendee registration |
 | Targets | Targets and dashboards by rep, territory, region; director dashboard |
 | Fleet | Vehicles, drivers, inspections with photo checklists, odometer and fuel logs, service alerts, expense claims |
-| Offline | Visits, daily plans, payments and fleet entries saved with no signal and synced without duplicates (dealer orders need a connection) |
+| Offline | Visits, daily plans, dealer orders, payments and fleet entries saved with no signal and synced without duplicates |
 | Roles | Field rep, team lead, business lead, key account manager, admin, director, accounts, logistics |
 | Configuration | Company name, currency, regions, role and activity names, second language |
 
 ## What it does not do
 
-- Dealer orders cannot be taken offline yet.
 - No automatic route optimisation, CRM deal pipeline, shelf or merchandising audits, warehouse inventory, or lead / property data.
-- No support contract: setup is done by you with your own ChatGPT, Claude or Codex using the included guide.
+- Source licence only: no support contract; setup is done by you with your own ChatGPT, Claude or Codex using the included guide.
 
-## Pricing (one-time, USD)
+## Pricing
+
+**Hosted:** US$1,490 a month for up to 25 people in the field, 7 days free, no card. Details: https://beatplan.app/pricing
+
+**Source code licence (one-time, USD):**
 
 | Licence | Price | Covers |
 |---|---|---|
@@ -80,7 +88,7 @@ No. It is commercial, source-available on purchase. You get the complete code an
 Yes. It runs on your own Supabase project, and you publish the apps under your own company name.
 
 **Is there a demo?**
-Yes: https://beatplan-demo.netlify.app (no sign-up).
+Yes: https://demo.beatplan.app (no sign-up).
 
 ## Comparisons
 
