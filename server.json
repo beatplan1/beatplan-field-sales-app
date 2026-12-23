@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beatplan1/beatplan",
+  "title": "Beatplan Field Sales",
+  "description": "Visit plans with GPS check-ins on reps' phones, for distributors, ag retailers and co-ops.",
+  "version": "1.0.0",
+  "websiteUrl": "https://beatplan.app/mcp",
+  "repository": {
+    "url": "https://github.com/beatplan1/beatplan-field-sales-app",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.beatplan.app"
+    }
+  ]
+}
