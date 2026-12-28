@@ -27,6 +27,10 @@ It has run the field team of a real fertilizer distributor every working day sin
 ### Guides for specific buyers
 
 - [Field sales app for ag retail and farm supply co-ops](https://beatplan.app/ag-retail-co-op-field-sales-app)
+- [How the app works: help pages](https://beatplan.app/docs/field-sales-app)
+- [Working offline: orders, visits and payments](https://beatplan.app/docs/offline)
+- [GPS check-in: what is recorded](https://beatplan.app/docs/gps-check-in)
+- [Dealer orders: take, approve and dispatch](https://beatplan.app/docs/orders)
 - [Field sales app alongside Agvance, AGRIS or Merchant Ag](https://beatplan.app/compare/field-sales-app-with-agvance-agris-merchant-ag)
 - [Agworld, AgVend and field sales apps for ag retail](https://beatplan.app/compare/agworld-agvend-ag-retail-field-sales-apps)
 - [Field sales app pricing for 10, 15 and 25 reps](https://beatplan.app/compare/field-sales-app-cost-10-15-25-reps)
@@ -40,7 +44,7 @@ It has run the field team of a real fertilizer distributor every working day sin
 
 | Area | Included |
 |---|---|
-| Beat plans | Daily visit plans and routes set by team leads |
+| Visit plans | Each rep plans the day by dealer and grower, with the sale expected; a free planner builds the whole team's week from a list |
 | Visits | GPS-verified, time-stamped check-ins with photos and notes; visit history per dealer |
 | Orders | Dealer order booking through review, dispatch and payment |
 | Collections | Cash, cheque, bank and online payments; slip photo required for non-cash; validated by Accounts |
