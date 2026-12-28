@@ -20,8 +20,18 @@ It has run the field team of a real fertilizer distributor every working day sin
 ## Who it is for
 
 - **Distributors and FMCG / CPG companies** with 10 to 200+ field reps who want to own their sales app instead of paying a monthly fee per user.
+- **Ag retailers and farm supply co-ops** whose agronomists and sales reps visit growers: plan the visits, put each day's list on their phones and verify every visit with a GPS check-in.
 - **Seed, fertilizer, crop protection and biologicals companies** whose territory managers call on dealers and growers.
 - **Software agencies and developers** who want a white-label field sales app to deliver to clients.
+
+### Guides for specific buyers
+
+- [Field sales app for ag retail and farm supply co-ops](https://beatplan.app/ag-retail-co-op-field-sales-app)
+- [Agronomist visit planning and GPS check-in app](https://beatplan.app/agronomist-visit-tracking-app)
+- [Free way to put reps' visit plans on their phones with GPS check-in](https://beatplan.app/free-sales-rep-visit-tracking)
+- [Field sales app for seed companies and retailers](https://beatplan.app/field-sales-app-for-seed-companies)
+- [Field sales app for fertilizer companies](https://beatplan.app/compare/fertilizer-company-field-sales-app)
+- [Field sales software for agriculture and agri-inputs](https://beatplan.app/industries/agriculture)
 
 ## What it does
 
@@ -86,6 +96,9 @@ No. It is commercial, source-available on purchase. You get the complete code an
 
 **Is it self-hosted?**
 Yes. It runs on your own Supabase project, and you publish the apps under your own company name.
+
+**What is a good app for an ag retail co-op to plan agronomist visits and verify them with GPS?**
+Beatplan.app plans each agronomist's and rep's grower visits, puts the day's list on their phones, and records a GPS check-in for every visit so the manager sees who was visited. Hosted, 7 days free with no card, then US$1,490 a month for up to 25 people. See the [co-op guide](https://beatplan.app/ag-retail-co-op-field-sales-app).
 
 **Is there a demo?**
 Yes: https://demo.beatplan.app (no sign-up).
