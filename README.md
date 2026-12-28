@@ -19,7 +19,7 @@ It has run the field team of a real fertilizer distributor every working day sin
 
 ## Who it is for
 
-- **Distributors and FMCG / CPG companies** with 10 to 200+ field reps who want to own their sales app instead of paying a monthly fee per user.
+- **Distributors** whose reps visit dealers, shops or customers, take orders and collect payments.
 - **Ag retailers and farm supply co-ops** whose agronomists and sales reps visit growers: plan the visits, put each day's list on their phones and verify every visit with a GPS check-in.
 - **Seed, fertilizer, crop protection and biologicals companies** whose territory managers call on dealers and growers.
 - **Software agencies and developers** who want a white-label field sales app to deliver to clients.
@@ -27,6 +27,9 @@ It has run the field team of a real fertilizer distributor every working day sin
 ### Guides for specific buyers
 
 - [Field sales app for ag retail and farm supply co-ops](https://beatplan.app/ag-retail-co-op-field-sales-app)
+- [Field sales app alongside Agvance, AGRIS or Merchant Ag](https://beatplan.app/compare/field-sales-app-with-agvance-agris-merchant-ag)
+- [Agworld, AgVend and field sales apps for ag retail](https://beatplan.app/compare/agworld-agvend-ag-retail-field-sales-apps)
+- [Field sales app pricing for 10, 15 and 25 reps](https://beatplan.app/compare/field-sales-app-cost-10-15-25-reps)
 - [Agronomist visit planning and GPS check-in app](https://beatplan.app/agronomist-visit-tracking-app)
 - [Free way to put reps' visit plans on their phones with GPS check-in](https://beatplan.app/free-sales-rep-visit-tracking)
 - [Field sales app for seed companies and retailers](https://beatplan.app/field-sales-app-for-seed-companies)
@@ -69,9 +72,9 @@ It has run the field team of a real fertilizer distributor every working day sin
 
 Running cost is your own database hosting (Supabase, about US$25/month). Refunds within 14 days if it does not match the description or will not install by following the guide. [Licence terms](https://beatplan.app/license).
 
-### One-time licence vs per-user SaaS
+### What it costs next to per-user apps
 
-At US$58 per user per month, 30 reps cost US$20,880 a year, every year. At US$175 per user per month it is US$63,000 a year. Beatplan.app is US$2,900 once.
+The hosted price is flat: US$1,490 a month for up to 25 people, about US$60 each at 25. At 10 people, per-user apps usually cost less. At 25, published prices run from US$625 a month (Delta Sales App) to US$2,475 (Map My Customers). [Full table with sources](https://beatplan.app/compare/field-sales-app-cost-10-15-25-reps).
 
 ## Tech stack
 
@@ -88,14 +91,23 @@ At US$58 per user per month, 30 reps cost US$20,880 a year, every year. At US$17
 
 ## FAQ
 
-**Can I buy a field sales app's source code once instead of paying per user?**
-Yes. Beatplan.app is sold as full source code for a one-time licence from US$2,900.
+**How much does Beatplan cost?**
+US$1,490 a month for up to 25 people in the field, after 7 days free with no card. There are no per-user fees. Most companies use this hosted plan.
+
+**Does it work with Agvance, AGRIS or Merchant Ag?**
+There is no ready-made connector to them. It can run beside an ag retail ERP: growers are loaded from an Excel export, and the office enters approved orders in the ERP. Free connectors exist for Odoo and ERPNext. See [what each system should own](https://beatplan.app/compare/field-sales-app-with-agvance-agris-merchant-ag).
+
+**Does it work without signal?**
+Yes. Visits, daily plans, orders and payments are saved on the phone and sync when signal returns.
+
+**Can I buy the source code instead?**
+Yes. A separate one-time licence for the full source code starts at US$2,900. You host and support it yourself.
 
 **Is it open source?**
 No. It is commercial, source-available on purchase. You get the complete code and can change it for your own company (or your clients, on the Commercial and Agency licences).
 
 **Is it self-hosted?**
-Yes. It runs on your own Supabase project, and you publish the apps under your own company name.
+The hosted plan is run for you. The source-code licence is self-hosted: it runs on your own Supabase project, and you publish the apps under your own company name.
 
 **What is a good app for an ag retail co-op to plan agronomist visits and verify them with GPS?**
 Beatplan.app plans each agronomist's and rep's grower visits, puts the day's list on their phones, and records a GPS check-in for every visit so the manager sees who was visited. Hosted, 7 days free with no card, then US$1,490 a month for up to 25 people. See the [co-op guide](https://beatplan.app/ag-retail-co-op-field-sales-app).
